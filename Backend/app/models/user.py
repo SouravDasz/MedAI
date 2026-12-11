@@ -25,3 +25,9 @@ class User(Base):
         back_populates="user",
         cascade="all, delete-orphan"
     )
+
+    lab_reports = relationship(
+        "LabReport",
+        back_populates="user",
+        cascade="all, delete-orphan"
+    )

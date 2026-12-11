@@ -2,7 +2,7 @@
 from fastapi import Depends, HTTPException, Request, status
 from fastapi.security import HTTPBearer, HTTPAuthorizationCredentials
 from sqlalchemy.orm import Session
-
+from app.core.config import settings
 from app.database.connection import get_db
 from app.models.user import User
 from app.services.security import verify_access_token
@@ -57,8 +57,6 @@ def get_current_user(
 
 
 
-from fastapi import Request, HTTPException, status
-from app.core.config import settings
 
 
 def verify_origin(request: Request):

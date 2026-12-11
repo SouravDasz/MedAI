@@ -8,6 +8,7 @@ import Register from './pages/auth/Register'
 import VerifyEmail from './pages/auth/VerifyEmail'
 import Dashboard from './pages/Dashboard'
 import Settings from './pages/Settings'
+import Profile from './pages/Profile'
 import Landing from './pages/Landing'
 import './App.css'
 
@@ -29,6 +30,7 @@ function AppRoutes() {
     <Route path="/auth/google/success" element={<OAuthSuccess />} />
     <Route element={<ProtectedRoute />}>
       <Route path="/dashboard" element={<Dashboard />} />
+      <Route path="/profile" element={<Profile />} />
       <Route path="/settings" element={<Settings />} />
     </Route>
     <Route path="*" element={<Navigate to="/" replace />} />

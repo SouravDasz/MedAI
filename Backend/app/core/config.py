@@ -37,6 +37,8 @@ class Settings(BaseSettings):
 
     REFRESH_TOKEN_EXPIRE_DAYS: int = 7
 
+    LLAMA_CLOUD_API_KEY: str
+
     model_config = SettingsConfigDict(
         env_file=".env",
         extra="ignore"

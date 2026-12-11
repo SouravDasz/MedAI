@@ -182,7 +182,7 @@ export default function ProfileMenu({ user, onLogout }) {
               <span className="profile-provider">{displayUser.auth_provider || 'Email'}</span>
             </div>
             <div className="profile-menu-actions" role="none">
-              <button type="button" role="menuitem" onClick={() => openModal('profile')}><UserRound size={17} /> My Profile</button>
+              <button type="button" role="menuitem" onClick={() => { setOpen(false); navigate('/profile') }}><UserRound size={17} /> My Profile</button>
               <button type="button" role="menuitem" onClick={() => openModal('edit')}><Pencil size={17} /> Edit Profile</button>
               <button type="button" role="menuitem" onClick={() => openModal('password')}><KeyRound size={17} /> Change Password</button>
               <button type="button" role="menuitem" onClick={() => { setOpen(false); navigate('/settings') }}><Settings size={17} /> Settings</button>
