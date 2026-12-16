@@ -1,7 +1,7 @@
 from sqlalchemy import Column,String,Integer,Text,Date,DateTime,ForeignKey
 from sqlalchemy.sql import func
 from sqlalchemy.orm import relationship
-
+from sqlalchemy import JSON
 
 
 from app.database.connection import Base
@@ -50,3 +50,7 @@ class LabReport(Base):
         back_populates="report",
         cascade="all, delete-orphan"
     )
+
+    report_type = Column(String(100), nullable=True, index=True)
+    summary = Column(Text, nullable=True)
+    suggestions = Column(JSON, nullable=True)

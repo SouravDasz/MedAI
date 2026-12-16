@@ -8,6 +8,13 @@ from app.models.refresh_session import RefreshSession
 # New models
 from app.models.lab_report import LabReport
 from app.models.lab_parameter import LabParameter
+from app.models.healthcare_facility import (
+    HealthcareEnrichmentJob,
+    HealthcareFacility,
+    HealthcareFacilityFieldSource,
+    HealthcareProviderSearchCache,
+    HealthcareFacilitySource,
+)
 
 
 def create_tables():
