@@ -87,6 +87,7 @@ router = APIRouter(
 # REGISTER USER
 
 
+
 @router.post(
     "/register",
     response_model=RegisterResponse,
@@ -150,7 +151,7 @@ def register_user(
 
 
 
-# VERIFY EMAIL OTP
+# VERIFY EMAIL OTP 
 
 
 @router.post("/verify-otp")

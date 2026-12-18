@@ -21,6 +21,8 @@ __pycache__/
 
 # Environment and secrets
 
+.env
+.evn
 .env.*
 *.env
 !.env.example
